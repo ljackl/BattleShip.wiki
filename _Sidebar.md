@@ -1,4 +1,4 @@
-* [Contents][contents]
+[Contents][contents]
 * [Team Details][team]
 * [Gameplay Overview][gameplayO]
 * [Game Screens and Flow][screens]
