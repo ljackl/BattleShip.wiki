@@ -1,5 +1,3 @@
-# Gameplay
-
 ## Goals
 Players aim to destroy the opposition's hidden fleet of battleships before the enemy can do the same.
 
