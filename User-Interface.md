@@ -32,10 +32,18 @@ The actual gameplay screen
 
 Links to:  
 Main menu by pressing the esc key and quitting the game  
-Credits when the player wins or loses the game    
+Score entry screen when a game finishes
 
 ## Credits
 Displays the games credits
 
 Links to:  
 Main menu via any key press or mouse click
+
+## Score Entry Screen
+Displays after a game has completed
+
+Links to:  
+Credits via credits button    
+Highscores via highscore button  
+Exit via exit button  
