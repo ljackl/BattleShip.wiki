@@ -1,4 +1,3 @@
-## Visual Assets
 ### Sprites
 * Carrier
 * Battleship
