@@ -1,5 +1,5 @@
 ## Game Flow Chart
-![flowchart](https://i.imgur.com/NCYTOmG.jpg)
+![flowchart](https://i.imgur.com/pldWm6x.jpg)
 
 
 ## Splash Screen
