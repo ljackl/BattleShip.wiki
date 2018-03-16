@@ -1,0 +1,1 @@
+Battleship is a turn-based strategy game that pits two commanders against each other in a battle to destroy the others fleet first. The game is played on PC with rambunctious sounds and cartoon art style.  
