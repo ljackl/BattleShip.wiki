@@ -1,3 +1,6 @@
+![flowchart](https://i.imgur.com/NCYTOmG.jpg)
+
+
 ## Splash Screen
 ![alt text][logo]
 
