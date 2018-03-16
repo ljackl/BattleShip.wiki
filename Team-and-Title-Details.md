@@ -1,4 +1,3 @@
-# Team and Title Details
 ## Game
 ### BattleShip
 ## Team Members
