@@ -1,4 +1,4 @@
-# User Interface
+# User Interface Screens
 ## Splashscreen
 Is the first thing a player sees when they launch the game.  
 Displays a battleship graphic of the game.  
@@ -32,10 +32,10 @@ The actual gameplay screen
 
 Links to:  
 Main menu by pressing the esc key and quitting the game  
-Credit when the player wins or loses the game    
+Credits when the player wins or loses the game    
 
 ## Credits
 Displays the games credits
 
 Links to:  
-Main menu by pressing any key or mouse click
+Main menu via any key press or mouse click
