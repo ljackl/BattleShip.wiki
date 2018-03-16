@@ -5,8 +5,8 @@
 [User Interface][ui]  
 [Gameplay][gameplay]  
 [Assets][assets]  
-* [Audio Assets][audio]
-* [Visual Assets][visual]
+&nbsp;&nbsp;[Audio Assets][audio]  
+&nbsp;&nbsp;[Visual Assets][visual]  
 
 
 
