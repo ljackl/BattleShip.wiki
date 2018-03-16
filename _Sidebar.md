@@ -1,12 +1,12 @@
 [Contents][contents]
-* [Team Details][team]
-* [Gameplay Overview][gameplayO]
-* [Game Screens and Flow][screens]
-* [User Interface][ui]
-* [Gameplay][gameplay]
-* [Assets][assets]
-  *[Audio Assets][audio]
-  *[Visual Assets][visual]
+[Team Details][team]
+[Gameplay Overview][gameplayO]
+[Game Screens and Flow][screens]
+[User Interface][ui]
+[Gameplay][gameplay]
+[Assets][assets]
+* [Audio Assets][audio]
+* [Visual Assets][visual]
 
 
 
