@@ -16,8 +16,3 @@
 * Ocean background
 * Game grid
 * User interface graphics
-
-## Audio
-### General
-* Hit (Explosion)
-* Miss (Splash)
