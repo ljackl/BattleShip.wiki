@@ -1,5 +1,5 @@
-[Contents][contents]
-[Team Details][team]
+[Contents][contents]  
+[Team Details][team]  
 [Gameplay Overview][gameplayO]
 [Game Screens and Flow][screens]
 [User Interface][ui]
