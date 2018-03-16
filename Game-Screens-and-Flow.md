@@ -1,7 +1,6 @@
+## Game Flow Chart
 ![flowchart](https://i.imgur.com/NCYTOmG.jpg)
 
 
 ## Splash Screen
-![alt text][logo]
-
-[logo]: https://i.imgur.com/jtW80tF.jpg "Logo Title Text 2"
+![splashscreen](https://i.imgur.com/jtW80tF.jpg)
