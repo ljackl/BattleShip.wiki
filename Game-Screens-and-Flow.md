@@ -1,2 +1,4 @@
 ## Splash Screen
-![Battle ship splash screen](https://imgur.com/a/9nqaj)
+![alt text][logo]
+
+[logo]: https://i.imgur.com/jtW80tF.jpg "Logo Title Text 2"
