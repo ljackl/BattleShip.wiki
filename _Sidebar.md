@@ -4,7 +4,7 @@
 [Game Screens and Flow][screens]  
 [User Interface][ui]  
 [Gameplay][gameplay]  
-[Assets][assets]  
+Assets  
 &nbsp;&nbsp;[Audio Assets][audio]  
 &nbsp;&nbsp;[Visual Assets][visual]  
 
@@ -16,6 +16,5 @@
 [screens]: https://github.com/ljackl/BattleShip/wiki/Game-Screens-and-Flow
 [ui]: https://github.com/ljackl/BattleShip/wiki/User-Interface
 [gameplay]: https://github.com/ljackl/BattleShip/wiki/Gameplay
-[assets]: https://github.com/ljackl/BattleShip/wiki/Assets
 [visual]: https://github.com/ljackl/BattleShip/wiki/Visual-Assets
 [audio]: https://github.com/ljackl/BattleShip/wiki/Audio-Assets
