@@ -1,4 +1,3 @@
-# User Interface Screens
 ## Splashscreen
 Is the first thing a player sees when they launch the game.  
 Displays a battleship graphic of the game.  
