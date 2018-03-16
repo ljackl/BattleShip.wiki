@@ -1,5 +1,4 @@
-# Project Assets
-## Graphics
+## Visual Assets
 ### Sprites
 * Carrier
 * Battleship
