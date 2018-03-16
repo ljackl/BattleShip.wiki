@@ -12,6 +12,7 @@
 * Miss (Splash)
 
 ### General
+* Splashscreen
 * Ocean background
 * Game grid
 * User interface graphics
