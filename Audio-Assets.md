@@ -1,1 +1,4 @@
-Here are the audio assets
+## Audio
+### General
+* Hit (Explosion)
+* Miss (Splash)
