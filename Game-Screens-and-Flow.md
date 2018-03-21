@@ -8,3 +8,6 @@
 
 ## In Game
 ![ingame](https://i.imgur.com/lZ0Sw7h.png)
+
+## Options
+![options screen](https://i.imgur.com/UUQaKpn.jpg)
