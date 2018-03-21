@@ -5,6 +5,8 @@
 ## Splash Screen
 ![splashscreen](https://i.imgur.com/jtW80tF.jpg)
 
+## Main Menu 
+![Main Menu](https://i.imgur.com/2dNblff.jpg)
 
 ## In Game
 ![ingame](https://i.imgur.com/lZ0Sw7h.png)
