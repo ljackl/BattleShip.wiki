@@ -21,7 +21,7 @@ Omitted image and sound files as they are pretty self explanatory.
 │   │   ├── cour.ttf <= Courier New font file
 │   │   ├── ffaccess.ttf <= FFF Access font file
 │   │   └── maven_pro_regular.ttf <= Maven Pro Regular font file
-│   ├── highscores.txt
+│   ├── highscores.txt <= contains the games high scores
 │   ├── images <= folder containing the projects image resources
 │   │   ├── ...
 │   ├── panels
