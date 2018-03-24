@@ -10,62 +10,22 @@
 │   │   ├── splash.txt <= contains the splash and explosion animation
 │   │   └── startup.txt <= contains the SwinGame splash screen animation
 │   ├── bundles
-│   │   ├── FileDialog.txt <= 
-│   │   └── splash.txt <= file that specifies all of the resources used by the splash screen
+│   │   ├── FileDialog.txt <= file that specifies resources used by dialogs
+│   │   └── splash.txt <= file that specifies resources used by the splash screen
 │   ├── fonts
 │   │   ├── arial.ttf <= Arial font file
 │   │   ├── cour.ttf <= Courier New font file
 │   │   ├── ffaccess.ttf <= FFF Access font file
 │   │   └── maven_pro_regular.ttf <= Maven Pro Regular font file
 │   ├── highscores.txt
-│   ├── images
-│   │   ├── deploy_button_hl.png <= 
-│   │   ├── deploy_dir_button_horiz.png <= 
-│   │   ├── deploy_dir_button_vert.png <= 
-│   │   ├── deploy.jpg <= 
-│   │   ├── deploy_play_button.png <= 
-│   │   ├── deploy_randomize_button.png <= 
-│   │   ├── discover.jpg <= 
-│   │   ├── explosion.png <= 
-│   │   ├── fdFile.png <= 
-│   │   ├── fdFolder.png <= 
-│   │   ├── FileDialog_Active.png <= 
-│   │   ├── FileDialog_Background.png <= 
-│   │   ├── FileDialog_Inactive.png <= 
-│   │   ├── FileDialog_Scroll.png <= 
-│   │   ├── FileDialog_ScrollSmall.png <= 
-│   │   ├── loader_empty.png <= 
-│   │   ├── loader_full.png <= 
-│   │   ├── main_page.jpg <= 
-│   │   ├── ship_deploy_horiz_1.png <= 
-│   │   ├── ship_deploy_horiz_2.png <= 
-│   │   ├── ship_deploy_horiz_3.png <= 
-│   │   ├── ship_deploy_horiz_4.png <= 
-│   │   ├── ship_deploy_horiz_5.png <= 
-│   │   ├── ship_deploy_vert_1.png <= 
-│   │   ├── ship_deploy_vert_2.png <= 
-│   │   ├── ship_deploy_vert_3.png <= 
-│   │   ├── ship_deploy_vert_4.png <= 
-│   │   ├── ship_deploy_vert_5.png <= 
-│   │   ├── SplashBack.png <= 
-│   │   ├── splash.png <= 
-│   │   ├── Swinburne.jpg <= 
-│   │   ├── SwinGameAni.jpg <= 
-│   │   └── SwinGameAni.png <= 
+│   ├── images <= folder containing the projects image resources
+│   │   ├── ...
 │   ├── panels
-│   │   └── FileDialog.txt <= 
-│   ├── sounds
-│   │   ├── error.wav <= 
-│   │   ├── hit.wav <= 
-│   │   ├── horrordrone.mp3 <= 
-│   │   ├── lose.wav <= 
-│   │   ├── sink.wav <= 
-│   │   ├── SwinGameStart.ogg <= 
-│   │   ├── SwinGameStart.wav <= 
-│   │   ├── watershot.wav <= 
-│   │   └── winner.wav <= 
-│   ├── SwinGame.icns <= 
-│   └── SwinGame.ico <= 
+│   │   └── FileDialog.txt <= file that specifies resources used by the panel
+│   ├── sounds <= folder containing the projects sound files
+│   │   ├── ...
+│   ├── SwinGame.icns <= default Swingame icons
+│   └── SwinGame.ico <= default Swingame icon
 └── src
     ├── DeploymentController.vb
     ├── DiscoveryController.vb
@@ -94,5 +54,3 @@
     │   ├── Tile.vb
     │   └── TileView.vb
     └── UtilityFunctions.vb
-
-14 directories, 111 files
