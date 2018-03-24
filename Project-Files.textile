@@ -1,3 +1,7 @@
+All project files with description.
+Omitted image and sound files as they are pretty self explanatory.
+<pre><code>
+.
 ├── build.sh <= bash shell script to build the project
 ├── clean.sh <= bash shell script to clean compiled objects
 ├── run.sh <= bash shell script to run the compiled project
@@ -54,3 +58,4 @@
     │   ├── Tile.vb
     │   └── TileView.vb
     └── UtilityFunctions.vb
+</code></pre>
