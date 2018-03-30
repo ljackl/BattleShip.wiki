@@ -1,7 +1,9 @@
 ### General
-* Hit (Explosion)
-* Miss (Splash)
-* Background seaside sounds
-* Menu button select
-* Player win sound
-* player lose sound
+* Error sound effect
+* Hit sound effect
+* Horror drone sound/music
+* Lose sound effect
+* Sink sound effect
+* SwinGame start sound effect
+* Miss sound effect
+* Winner sound effect
