@@ -31,31 +31,31 @@ Omitted image and sound files as they are pretty self explanatory.
 │   ├── SwinGame.icns <= default Swingame icons
 │   └── SwinGame.ico <= default Swingame icon
 └── src
-    ├── DeploymentController.vb
-    ├── DiscoveryController.vb
-    ├── EndingGameController.vb
-    ├── GameController.vb
-    ├── GameLogic.vb
-    ├── GameResources.vb
-    ├── GameState.vb
-    ├── HighScoreController.vb
-    ├── MenuController.vb
+    ├── DeploymentController.vb <= Deployment phase interaction controller
+    ├── DiscoveryController.vb <= Battle phase interaction controller
+    ├── EndingGameController.vb <= End game interaction controller
+    ├── GameController.vb <= Handles controlling the game, user input and displaying the game state
+    ├── GameLogic.vb <= Entry point for the game, contains the  game loop
+    ├── GameResources.vb <= Handles the loading and usage of game related resource files; images, sound etc
+    ├── GameState.vb <= Is a simple enumeration for the various game states, used to control game flow
+    ├── HighScoreController.vb <= Controls displaying and collecting high score data
+    ├── MenuController.vb <= Handles the drawing and user interactions for the in game menus
     ├── Model
-    │   ├── AIHardPlayer.vb
-    │   ├── AIMediumPlayer.vb
-    │   ├── AIOption.vb
-    │   ├── AIPlayer.vb
-    │   ├── AttackResult.vb
-    │   ├── BattleShipsGame.vb
-    │   ├── Direction.vb
-    │   ├── ISeaGrid.vb
-    │   ├── Player.vb
-    │   ├── ResultOfAttack.vb
-    │   ├── SeaGridAdapter.vb
-    │   ├── SeaGrid.vb
-    │   ├── ShipName.vb
-    │   ├── Ship.vb
-    │   ├── Tile.vb
-    │   └── TileView.vb
-    └── UtilityFunctions.vb
+    │   ├── AIHardPlayer.vb <= Contains a hard level AI
+    │   ├── AIMediumPlayer.vb <= Contains a medium level AI
+    │   ├── AIOption.vb <= Enumeration for the different AI levels
+    │   ├── AIPlayer.vb <= Is the top level AI player and also a easy level AI
+    │   ├── AttackResult.vb <= Calculates the result after a shot has been made 
+    │   ├── BattleShipsGame.vb <= Handles the game itself, such as turn taking, current player, win/lose
+    │   ├── Direction.vb <= Enumeration for ship orientation
+    │   ├── ISeaGrid.vb <= Provides a read only interface of the game grid
+    │   ├── Player.vb <= Contains player related objects and methods; grids, stats
+    │   ├── ResultOfAttack.vb <= Enumeration for shot results
+    │   ├── SeaGridAdapter.vb <= Allows for the change in a sea grid view
+    │   ├── SeaGrid.vb <= The grid upon which the ships are deployed
+    │   ├── ShipName.vb <= Contains ship details; shipname, size, number of hits taken, location
+    │   ├── Ship.vb <= Enumeration for ship names
+    │   ├── Tile.vb <= Contains tile related details; location, type and if its been shot before
+    │   └── TileView.vb <= Enumeration for tile type
+    └── UtilityFunctions.vb <= Contains utility methods for drawing and interacting with the mouse pointer
 </code></pre>
