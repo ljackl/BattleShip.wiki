@@ -7,7 +7,8 @@
 Assets  
 &nbsp;&nbsp;[Audio Assets][audio]  
 &nbsp;&nbsp;[Visual Assets][visual]  
-
+[Project Files][project_files]  
+[Functional Issues][func_issues]  
 
 
 [contents]: https://github.com/ljackl/BattleShip/wiki/Contents
@@ -18,3 +19,5 @@ Assets
 [gameplay]: https://github.com/ljackl/BattleShip/wiki/Gameplay
 [visual]: https://github.com/ljackl/BattleShip/wiki/Visual-Assets
 [audio]: https://github.com/ljackl/BattleShip/wiki/Audio-Assets
+[project_files]: https://github.com/ljackl/BattleShip/wiki/Project-Files
+[func_issues]: https://github.com/ljackl/BattleShip/wiki/Functional-Issues-with-Base-Game
