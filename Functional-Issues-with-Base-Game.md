@@ -1,1 +1,3 @@
----
+- Ship placement on the game/ship setup screen doesn't work properly; the ships are not place in designated position
+- when randomizing ship placement some can be placed out of bounds 
+- no losing screen, the game just returns to mains screen; I'm not sure if this is a functional issue?
