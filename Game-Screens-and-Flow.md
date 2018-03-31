@@ -1,9 +1,9 @@
 ## Game Flow Chart
-![flowchart](https://i.imgur.com/pldWm6x.jpg)
+![flowchart](https://i.imgur.com/PH16KyC.jpg)
 
 
 ## Splash Screen
-![splashscreen](https://i.imgur.com/jtW80tF.jpg)
+![splashscreen](https://i.imgur.com/4cYqNGi.png)
 
 ## Main Menu 
 ![Main Screen](https://i.imgur.com/hJZ71xW.png)
@@ -23,8 +23,8 @@
 ## Winning Screen
 ![Winning screen](https://i.imgur.com/5i2zAgV.png)
 
-##Enter Score Screen 
+## Enter Score Screen 
 ![Enter Score Screen](https://i.imgur.com/d8FiN3U.png)
 
 ## Options
-![options screen](https://i.imgur.com/UUQaKpn.jpg)
+![options screen](https://i.imgur.com/oObX7nV.png)
