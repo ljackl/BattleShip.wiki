@@ -8,7 +8,7 @@ Assets
 &nbsp;&nbsp;[Audio Assets][audio]  
 &nbsp;&nbsp;[Visual Assets][visual]  
 [Project Files][project_files]  
-[Functional Issues][func_issues] 
+[Functional Issues][func_issues]   
 [Converting VB to C#][convert_vb] 
 
 
