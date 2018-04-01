@@ -8,7 +8,8 @@ Assets
 &nbsp;&nbsp;[Audio Assets][audio]  
 &nbsp;&nbsp;[Visual Assets][visual]  
 [Project Files][project_files]  
-[Functional Issues][func_issues]  
+[Functional Issues][func_issues] 
+[Converting VB to C#][convert_vb] 
 
 
 [contents]: https://github.com/ljackl/BattleShip/wiki/Contents
@@ -21,3 +22,4 @@ Assets
 [audio]: https://github.com/ljackl/BattleShip/wiki/Audio-Assets
 [project_files]: https://github.com/ljackl/BattleShip/wiki/Project-Files
 [func_issues]: https://github.com/ljackl/BattleShip/wiki/Functional-Issues-with-Base-Game
+[convert_vb]: https://github.com/ljackl/BattleShip/wiki/VB-to-C%23-Tools
