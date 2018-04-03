@@ -6,6 +6,22 @@ Current state of documentation:
 * Functions are described in briefly throughout the code base before definition
   * Seems to be useful, should make understanding simple
   * XML comment format allows easy generation of a documentation file
+  * Some functions lack either explanations or correct XML formatting:
+    * file: UtilityFunctions
+      * AddExplosion
+      * AddSplash
+      * _Animations
+      * AddAnimation
+      * UpdateAnimations
+      * DrawAnimations
+      * DrawAnimationSequence
+    * file: GameResources
+      *
+      *
+      *
+
+
+
 * Swingame documentation is available at:
   * http://www.swingame.com/
 * Coding convention follows Microsofts .NET 4.0 framework standards
