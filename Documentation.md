@@ -4,6 +4,10 @@ Current state of documentation:
   * How to play
   * Help and other usability documentation
 * Functions are described in briefly throughout the code base before definition
-  * Seems to be useful, should make understanding simple.
+  * Seems to be useful, should make understanding simple
+  * XML comment format allows easy generation of a documentation file
 * Swingame documentation is available at:
   * http://www.swingame.com/
+* Coding convention follows Microsofts .NET 4.0 framework standards
+  * Full guidelines: https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/
+  * Simple reference: http://www.dofactory.com/reference/csharp-coding-standards
