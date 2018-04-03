@@ -35,9 +35,9 @@ Current state of documentation:
       * FreeSounds
       * FreeMusic
       * FreeResources
-    * GameLogic
+    * file: GameLogic
       * Main
-    * GameController
+    * file: GameController
       * PlayHitSequence
       * PlayMissSequence
 * Swingame documentation is available at:
