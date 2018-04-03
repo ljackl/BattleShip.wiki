@@ -38,17 +38,8 @@ Current state of documentation:
     * GameLogic
       * Main
     * GameController
-      *
-      *
-
-      *
-
-      *
-
-
-      
-
-
+      * PlayHitSequence
+      * PlayMissSequence
 * Swingame documentation is available at:
   * http://www.swingame.com/
 * Coding convention follows Microsofts .NET 4.0 framework standards
