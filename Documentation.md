@@ -16,20 +16,37 @@ Current state of documentation:
       * DrawAnimations
       * DrawAnimationSequence
     * file: GameResources
-      *
-      *
-      *
-      *
-      *
-      *
+      * LoadFonts
+      * LoadImages
+      * LoadSounds
+      * LoadMusic
+      * ShowLoadingScreen
+      * PlaySwinGameIntro
+      * ShowMessage
+      * EndLoadingScreen
+      * NewFont
+      * NewImage
+      * NewTransparentColorImage
+      * NewTransparentColourImage
+      * NewSound
+      * NewMusic
+      * FreeFonts
+      * FreeImages
+      * FreeSounds
+      * FreeMusic
+      * FreeResources
+    * GameLogic
+      * Main
+    * GameController
       *
       *
 
-
-
+      *
 
       *
 
+
+      
 
 
 * Swingame documentation is available at:
