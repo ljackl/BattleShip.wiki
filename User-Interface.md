@@ -1,48 +1,61 @@
 ## Splashscreen
 Is the first thing a player sees when they launch the game.  
-Displays a battleship graphic of the game.  
+Displays a loading bar.  
 
-Links to:  
-Main Menu via any button or click
+Goes to:  
+Main Menu
 
 ## Main Menu
 The main menu for BattleShips. The player can navigate to options and highscores from here. They can also exit and play the game.
 
-Links to:  
-Options via options button  
-Highscores via highscore button  
-Gameplay via blay button  
-Exit via exit button  
+Goes to:  
+Setup via setup button  
+Highscores via score button  
+Game/Ship Setup via play button  
+Exit via quit button  
 
 ## Options
-Displays game related options
+Is a popup on the main menu where a player can choose between easy, medium and hard.
 
-Links to:  
-Main menu via apply or cancel buttons  
+Goes to:  
+Main menu via selecting a difficulty  
 
 ## Highscores
 Lists the games highscores
 
-Links to:  
-Main menu by ok button  
+Goes to:  
+Main menu by esc key  
 
-## Gameplay
-The actual gameplay screen
+## Game/Ship Setup
+The game deployment phase screen
 
-Links to:  
+Goes to:  
 Main menu by pressing the esc key and quitting the game  
-Score entry screen when a game finishes
+In game via play button
 
-## Credits
-Displays the games credits
+## In game
+The game play screen
 
-Links to:  
-Main menu via any key press or mouse click
+Goes to:  
+Main menu by pressing the esc key or by losing the game  
+Options via esc key  
+Winning Screen by winning the game  
+
+## Winning Screen
+Displays that you have won  
+
+Goes to:  
+Score Entry Screen
 
 ## Score Entry Screen
-Displays after a game has completed
+Displays after a game has completed  
 
-Links to:  
-Credits via credits button    
-Highscores via highscore button  
-Exit via exit button  
+Goes to:  
+Main menu 
+
+## Options
+Provides options to return to previous screen, surrender a game and quit.  
+
+Goes to:  
+Previous screen 
+Main Menu via quit  
