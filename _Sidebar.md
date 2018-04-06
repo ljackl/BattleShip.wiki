@@ -10,7 +10,8 @@ Assets
 [Project Files][project_files]  
 [Functional Issues][func_issues]   
 [Converting VB to C#][convert_vb]
-[Documentation][ldocumentation] 
+[Documentation][ldocumentation]  
+[Extension Ideas][eIdeas]
 
 
 
@@ -26,3 +27,4 @@ Assets
 [func_issues]: https://github.com/ljackl/BattleShip/wiki/Functional-Issues-with-Base-Game
 [convert_vb]: https://github.com/ljackl/BattleShip/wiki/VB-to-C%23-Tools
 [ldocumentation]: https://github.com/ljackl/BattleShip/wiki/Documentation
+[eIdeas]: https://github.com/ljackl/BattleShip/wiki/Extension-Ideas
