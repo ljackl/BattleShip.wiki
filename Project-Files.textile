@@ -59,3 +59,8 @@ Omitted image and sound files as they are pretty self explanatory.
     │   └── TileView.vb <= Enumeration for tile type
     └── UtilityFunctions.vb <= Contains utility methods for drawing and interacting with the mouse pointer
 </code></pre>
+
+Unused Project Files
+<pre><code>
+...
+</code></pre>
