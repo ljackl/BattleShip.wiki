@@ -62,5 +62,31 @@ Omitted image and sound files as they are pretty self explanatory.
 
 Unused Project Files
 <pre><code>
-...
+animations
+- startup.txt
+
+bundles
+- FileDialog.txt
+
+fonts
+- Maven_pro_regular.ttf
+
+images
+- fdFile.png
+- fdFolder.png
+- FileDialog_Active.png
+- FileDialog_Background.png
+- FileDialog_Inactive.png
+- FileDialog_Scroll.png
+- FileDialog_ScrollSmall.png
+- SplashBack.png
+- Swinburne.jpg
+- SwinGameAni.jpg
+- SwinGameAni.jpg
+
+panels
+- FileDialog.txt
+
+sounds
+- SwinGameStart.wav
 </code></pre>
