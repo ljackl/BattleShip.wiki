@@ -9,3 +9,4 @@
 * Special ship abilities
     * Reveal fog of war for a certain area
     * Super bomb that hits all ships in a certain radius
+* Tell the player which ship was hit instead of having a generic message
