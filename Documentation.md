@@ -8,38 +8,38 @@ Current state of documentation:
   * XML comment format allows easy generation of a documentation file
   * Some functions lack either explanations or correct XML formatting:
     * file: UtilityFunctions
-      * AddExplosion
-      * AddSplash
-      * _Animations
-      * AddAnimation
-      * UpdateAnimations
-      * DrawAnimations
-      * DrawAnimationSequence
+      * ~~AddExplosion~~
+      * ~~AddSplash~~
+      * _Animations - Just a list of animations so comments aren't needed.
+      * ~~AddAnimation~~
+      * ~~UpdateAnimations~~
+      * ~~DrawAnimations~~
+      * ~~DrawAnimationSequence~~
     * file: GameResources
-      * LoadFonts
-      * LoadImages
-      * LoadSounds
-      * LoadMusic
-      * ShowLoadingScreen
-      * PlaySwinGameIntro
-      * ShowMessage
-      * EndLoadingScreen
-      * NewFont
-      * NewImage
-      * NewTransparentColorImage
-      * NewTransparentColourImage
-      * NewSound
-      * NewMusic
-      * FreeFonts
-      * FreeImages
-      * FreeSounds
-      * FreeMusic
-      * FreeResources
+      * ~~LoadFonts~~
+      * ~~LoadImages~~
+      * ~~LoadSounds~~
+      * ~~LoadMusic~~
+      * ~~ShowLoadingScreen~~
+      * ~~PlaySwinGameIntro~~
+      * ~~ShowMessage~~
+      * ~~EndLoadingScreen~~
+      * ~~NewFont~~
+      * ~~NewImage~~
+      * ~~NewTransparentColorImage~~
+      * ~~NewTransparentColourImage~~
+      * ~~NewSound~~
+      * ~~NewMusic~~
+      * ~~FreeFonts~~
+      * ~~FreeImages~~
+      * ~~FreeSounds~~
+      * ~~FreeMusic~~
+      * ~~FreeResources~~
     * file: GameLogic
-      * Main
+      * ~~Main~~
     * file: GameController
-      * PlayHitSequence
-      * PlayMissSequence
+      * ~~PlayHitSequence~~
+      * ~~PlayMissSequence~~
 * Swingame documentation is available at:
   * http://www.swingame.com/
 * Coding convention follows Microsofts .NET 4.0 framework standards
