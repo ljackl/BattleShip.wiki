@@ -40,6 +40,20 @@ Current state of documentation:
     * file: GameController
       * ~~PlayHitSequence~~
       * ~~PlayMissSequence~~
+    * file: Player.cs
+      * ~~IsDestroyed~~
+      * ~~Hits~~
+      * ~~Score~~
+      * ~~RandomizeDeployment~~
+    * file: Ship.cs
+      * ~~Columns~~
+      * ~~Direction~~
+      * ~~Ship~~
+      * ~~Hit~~
+      * ~~IsDestroyed~~
+    * file: ShipName.cs
+      * ~~Shipname~~
+
 * Swingame documentation is available at:
   * http://www.swingame.com/
 * Coding convention follows Microsofts .NET 4.0 framework standards
