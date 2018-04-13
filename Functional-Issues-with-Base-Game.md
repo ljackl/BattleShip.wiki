@@ -9,3 +9,4 @@
 ## Minor Issues:
 - Selecting an already shot spot increases a shot on the scoreboard
 - Crashing on Linux related to SwinGame library
+- Game stops responding when closing
