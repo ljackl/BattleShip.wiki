@@ -10,3 +10,4 @@
 - Selecting an already shot spot increases a shot on the scoreboard
 - Crashing on Linux related to SwinGame library
 - Game stops responding when closing
+- When enemy destroys a players ship it prints "The AI destroyed the enemy's *ship*"
